@@ -1,8 +1,13 @@
+local settings = require('config.settings')
+
 return {
   "vimwiki/vimwiki",
   init = function()
     vim.g.vimwiki_list = {
-      { path = "H:\\docs", syntax = "markdown", ext = ".md" },
+      { path = settings.vimwiki_path, 
+        syntax = "markdown", 
+        ext = ".md" 
+    },
     }
   end,
 
