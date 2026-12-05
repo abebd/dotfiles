@@ -1,5 +1,5 @@
 return {
-    vimwiki_path = "H:/docs",
-    vimwiki_diary_path = "H:/docs/diary",
+    vimwiki_path = "~/vimwiki",
+    vimwiki_diary_path = "~/vimwiki/diary",
     vimwiki_todo_search_string = [[\- \[ \] TODO]] 
 }

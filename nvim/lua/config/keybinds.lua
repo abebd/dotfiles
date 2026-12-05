@@ -1,5 +1,4 @@
-vim.g.mapleader = ","
-vim.g.maplocalleader = ","
+-- leader is in init.lua
 
 vim.keymap.set('t', '<Esc>', [[<C-\><C-n>]], { desc = 'Exit terminal mode' })
 
@@ -24,3 +23,7 @@ vim.keymap.set("n", "<leader>b", "<cmd>Telescope buffers<cr>", { desc = "Telesco
 --vim.keymap.set("n", "<leader>t", "<cmd>Telescope tags<cr>", { desc = "Telescope Tags" })
 
 vim.keymap.set("n", "<leader>t", "<cmd>ToggleTermCustom<cr>", { desc = "Toggle terminal" })
+
+-- vimwiki
+vim.keymap.set("n", "<C-space>", "<cmd>VimwikiToggleListItem<cr>")
+

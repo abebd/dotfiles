@@ -209,6 +209,7 @@ exec_always --no-startup-id wallpaper -a
 exec_always --no-startup-id $HOME/.config/polybar/launch.sh --my-first-polybar
 exec_always --no-startup-id picom -b --backend xrender
 exec_always --no-startup-id "sleep 1 && xrandr --output DP-1 --mode 2560x1440 --rate 165.00"
+exec_always --no-startup-id setxkbmap -layout se,us -option grp:alt_shift_toggle
 
 # Gruvbox Color Variables
 #set $bg      #282828
