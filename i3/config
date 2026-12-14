@@ -72,6 +72,7 @@ bindsym $mod+Shift+q kill
 #bindcode $mod+40 exec "~/.config/rofi/launchers/type-2/launcher.sh"
 bindcode $mod+40 exec "rofi -theme '~/.config/rofi/colors/onedark.rasi' -show drun"
 bindsym $mod+g exec "firefox"
+#bindsym $mod+g exec "librewolf"
 bindsym $mod+n exec swaync-client -t -sw
 # There also is i3-dmenu-desktop which only displays applications shipping a
 # .desktop file. It is a wrapper around dmenu, so you need that installed.
