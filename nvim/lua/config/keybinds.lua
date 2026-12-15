@@ -27,3 +27,15 @@ vim.keymap.set("n", "<leader>t", "<cmd>ToggleTermCustom<cr>", { desc = "Toggle t
 -- vimwiki
 vim.keymap.set("n", "<C-space>", "<cmd>VimwikiToggleListItem<cr>")
 
+vim.keymap.set("n", "-", function()
+  local bufname = vim.api.nvim_buf_get_name(0)
+  local target = vim.fn.isdirectory(bufname) == 1
+      and vim.fn.fnamemodify(bufname, ":p:h:h")
+    or vim.fn.expand("%:p:h")
+
+  if target == "" then
+    target = vim.fn.getcwd()
+  end
+
+  vim.cmd.edit(vim.fn.fnameescape(target))
+end, { desc = "Open parent directory with dir.lua" })
