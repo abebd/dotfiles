@@ -1,1 +1,1 @@
-return { "sindrets/diffview.nvim", cmd = "DiffviewOpen" }
+return { "sindrets/diffview.nvim", cmd = "DiffviewOpen", lazy = false }

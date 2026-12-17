@@ -1,5 +1,6 @@
 return {
   "vimwiki/vimwiki",
+  lazy = false,
   keys = { { "<leader>ww", "<cmd>VimwikiIndex<cr>", desc = "Open Vimwiki Index" } },
   init = function()
     -- Your existing configurations
